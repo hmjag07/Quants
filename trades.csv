@@ -195,3 +195,4 @@ ts_utc,bar_time,event,instrument,side,units,price,stop_loss,take_profit,realized
 2026-12-02T17:45:13+00:00,2026-12-02T17:30:00+00:00,ENTRY,SPY,1,137,740.837957,737.78,746.99,,101489.55,signal,e7c09beb-6b8d-4bb7-a59a-9a955e7758db,alpaca
 2026-12-02T20:15:10+00:00,2026-12-02T20:00:00+00:00,EXIT,SPY,-1,137,740.59,,,-33.97,101471.05,signal_change,56792c4b-bd92-42c6-92f0-fc1f077cf43b,alpaca
 2026-12-03T13:45:06+00:00,2026-12-03T13:30:00+00:00,SKIP,SPY,-1,,,,,,,market closed,,alpaca
+2026-12-03T14:31:13+00:00,2026-12-03T14:15:00+00:00,REJECTED,SPY,-1,138,,736.24,728.98,,,/v2/orders -> HTTP 422: client_order_id must be unique,,alpaca
