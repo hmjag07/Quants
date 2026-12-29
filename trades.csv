@@ -256,3 +256,4 @@ ts_utc,bar_time,event,instrument,side,units,price,stop_loss,take_profit,realized
 2026-12-28T18:15:10+00:00,2026-12-28T18:00:00+00:00,ENTRY,SPY,1,140,737.323857,735.77,740.51,,103391.2,signal,b84b3443-6ef8-4df1-b95a-e502fc5a1e63,alpaca
 2026-12-29T14:30:07+00:00,2026-12-29T14:15:00+00:00,REJECTED,SPY,,,,,,,,"close failed (signal_change): /v2/positions/SPY -> HTTP 403: insufficient qty available for order (requested: 140, available: 0)",,alpaca
 2026-12-29T15:00:15+00:00,2026-12-29T14:45:00+00:00,EXIT,SPY,-1,140,738.286429,,,134.76,103524.36,signal_change,33721d4c-bb6a-404f-8915-f34626fbd6c7,alpaca
+2026-12-29T16:15:08+00:00,2026-12-29T16:00:00+00:00,ENTRY,SPY,-1,140,736.33,737.92,733.11,,103522.96,signal,19e2a31a-7ea7-4dfe-a555-2fcb5e5c0117,alpaca
