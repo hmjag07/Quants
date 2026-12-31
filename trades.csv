@@ -263,3 +263,4 @@ ts_utc,bar_time,event,instrument,side,units,price,stop_loss,take_profit,realized
 2026-12-30T21:00:06+00:00,2026-12-30T20:45:00+00:00,SKIP,SPY,-1,,,,,,,market closed,,alpaca
 2026-12-31T14:00:06+00:00,2026-12-31T13:45:00+00:00,SKIP,SPY,-1,,,,,,,market closed,,alpaca
 2026-12-31T14:45:14+00:00,2026-12-31T14:30:00+00:00,ENTRY,SPY,-1,143,725.170209,727.76,720.22,,103937.81,signal,9fe30354-e2ff-464f-9967-6d9640cd13f8,alpaca
+2026-12-31T17:30:05+00:00,2026-12-31T17:15:00+00:00,EXIT,SPY,1,,,,,,104668.55,stop_or_take_profit,,alpaca
